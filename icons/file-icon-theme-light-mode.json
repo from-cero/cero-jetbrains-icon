@@ -38,6 +38,7 @@
     "h": "_c_h",
     "hpp": "_cpp_h",
     "http": "_http",
+    "ipynb": "_jupyter",
     "jpeg": "_image",
     "jpg": "_image",
     "o": "_binary",
