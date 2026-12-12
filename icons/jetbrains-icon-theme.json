@@ -306,6 +306,12 @@
     "_jsx_test_dark": {
       "iconPath": "../assets/file/dark/jsx_test.svg"
     },
+    "_jupyter": {
+      "iconPath": "../assets/file/light/jupyter.svg"
+    },
+    "_jupyter_dark": {
+      "iconPath": "../assets/file/dark/jupyter.svg"
+    },
     "_license": {
       "iconPath": "../assets/file/light/license.svg"
     },
@@ -473,6 +479,7 @@
       "h": "_c_h",
       "hpp": "_cpp_h",
       "http": "_http",
+      "ipynb": "_jupyter",
       "jpeg": "_image",
       "jpg": "_image",
       "o": "_binary",
@@ -625,6 +632,7 @@
     "h": "_c_h_dark",
     "hpp": "_cpp_h_dark",
     "http": "_http_dark",
+    "ipynb": "_jupyter_dark",
     "jpeg": "_image_dark",
     "jpg": "_image_dark",
     "o": "_binary_dark",

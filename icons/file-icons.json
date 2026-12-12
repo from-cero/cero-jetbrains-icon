@@ -245,6 +245,12 @@
   "_jsx_test_dark": {
     "iconPath": "../assets/file/dark/jsx_test.svg"
   },
+  "_jupyter": {
+    "iconPath": "../assets/file/light/jupyter.svg"
+  },
+  "_jupyter_dark": {
+    "iconPath": "../assets/file/dark/jupyter.svg"
+  },
   "_license": {
     "iconPath": "../assets/file/light/license.svg"
   },
